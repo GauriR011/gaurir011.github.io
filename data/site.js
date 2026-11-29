@@ -2,8 +2,9 @@
    Text in [square brackets] is a placeholder and is shown in italics until replaced. */
 window.SITE = {
   name: "Gauri Revankar",
-  headline: "Dubai, United Arab Emirates | UAE Golden Visa Holder",
-  // location: "Dubai, United Arab Emirates", // change if you prefer another location
+  headline: "Data Scientist • Data Analyst ",
+  location: `Dubai, United Arab Emirates (UAE Golden Visa Holder)
+   Open to opportunities in the UK (HPI Visa)`, // change if you prefer another location
   bio: `Master’s graduate in Data Science from the University of Texas at Austin with experience in **data science, machine learning, and analytics-driven product insights**. 
   Skilled in using Python and SQL to & **analyse large-scale datasets, build predictive models**, and **develop dashboards** that support business decision-making and performance tracking. 
   Hands-on experience developing and evaluating **deep neural networks, NLP solutions, Agentic AI and AI-powered applications** using Python and open-source ML frameworks.`,
@@ -12,7 +13,7 @@ window.SITE = {
   email: "revankarg06@gmail.com",
   linkedin: "https://www.linkedin.com/in/gauri-revankar",
   github: "https://github.com/GauriR011",
-  resume: "assets/resume/Gauri_Resume.docx", // add your PDF with this exact name
+  resume: "assets/resume/Gauri_Resume.pdf", // add your PDF with this exact name
   lenses: [
     { title: "Data science & AI", text: "Statistics, machine learning and deep learning applied to predictive models, neural networks, NLP and AI-powered applications, using Python, PyTorch, TensorFlow and agentic AI frameworks.", tags: ["Python", "PyTorch", "TensorFlow", "NLP", "RAG", "Agentic AI"] },
     { title: "Analytics & insight", text: "Analysis of sales, product and customer-feedback data to find trends, define performance metrics and build dashboards that support business decisions.", tags: ["SQL", "Excel", "Power BI", "Tableau", "Streamlit", "A/B Testing"] }
@@ -35,7 +36,7 @@ window.SITE = {
        { company: "Heriot-Watt University", title: "Teacher's Assistant", place: "Dubai, UAE", dates: "Sept 2023 – Nov 2023",
       bullets: [
         "Worked as a **Lab Helper** for Year 2 students for the *Data Structures and Algorithms* course.", 
-        "Role involved clearing concepts and assignment-related doubts of students during the lab sessions and providing assistance in **code checking and marking** during submissions."],
+        "Role involved clearing concepts and assignment-related doubts of students during the lab sessions and providing assistance in code checking and marking during submissions."],
       tags: ["Interpersonal Communication", "Problem Solving", "Evaluation and Feedback", "Communication"] },
     
       { company: "Reckitt", title: "Mobile Application Development Intern", place: "Dubai, UAE", dates: "Jul 2023 – Sep 2023",

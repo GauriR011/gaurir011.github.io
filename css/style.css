@@ -1,4 +1,4 @@
-:root{--bg:#F5EFE8;--bg2:#EAE0D6;--text:#664930;--muted:#7A6049;/* #997E67 darkened slightly for AA contrast on small text */--accent:#CCBEB1;--line:#D8C8B9;--cta:#8A6E57;/* #997E67 deepened for AA contrast with white text */--soft:#FFDBBB;--serif:"Roboto Serif",Georgia,"Times New Roman",serif}
+:root{--bg:#F5EFE8;--bg2:#EAE0D6;--text:#664930;--muted:#7A6049; --loc_highlight:#fce1c1;/* #997E67 darkened slightly for AA contrast on small text */--accent:#CCBEB1;--line:#D8C8B9;--cta:#8A6E57;/* #997E67 deepened for AA contrast with white text */--soft:#FFDBBB;--serif:"Roboto Serif",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
 ::selection{background:var(--soft)}img{max-width:100%;display:block}
@@ -105,3 +105,11 @@ strong{font-weight:600;color:var(--text)}em{color:var(--text)}
 #education-list .entry{padding-bottom:22px;margin-bottom:22px}
 #education-list .entry:last-child{padding:0;margin:0}
 @media (max-width:860px){#education.sec{padding:40px 0}}
+
+/* role line: bold, larger, tight to the location line below */
+.headline.role{font-size:1.2rem;font-weight:600;letter-spacing:.04em;color:var(--text);margin:0 0 4px}
+.hero h1{margin-bottom:10px}
+@media (max-width:860px){.headline.role{font-size:1.05rem}}
+
+/* highlighted location line (same peach as text selection) */
+.headline.loc{display:inline-block;background:var(--loc_highlight);color:var(--text);padding:3px 12px;border-radius:6px;margin:0 0 24px;line-height:1.6}

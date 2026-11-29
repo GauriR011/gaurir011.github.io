@@ -9,18 +9,17 @@ const tags=a=>`<ul class="tags">${a.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`
 const ext=(u,l)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`;
 const IN='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.500v6.200zM5.300 7.400a2.100 2.100 0 110-4.200 2.100 2.100 0 010 4.200zM7.100 20.500H3.600V9h3.500v11.500z"/></svg>';
 const GH='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.500 11.500 0 00-3.600 22.400c.6.100.8-.2.8-.6v-2c-3.200.7-3.900-1.500-3.900-1.500-.5-1.300-1.300-1.700-1.300-1.700-1-.7.100-.7.100-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.700 1.300 3.400 1 .1-.8.400-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 015.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.300c0 .3.200.7.800.6A11.500 11.500 0 0012 .5z"/></svg>';
-const social=()=>`<a class="icon" href="${esc(S.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">${IN}</a>
-<a class="icon" href="${esc(S.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub">${GH}</a>
-<a class="icon" href="mailto:${esc(S.email)}" aria-label="Email" title="Copy email address">${MAIL}</a>`;
+const social0=()=>`<a class="icon" href="${esc(S.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">${IN}</a><a class="icon" href="${esc(S.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub">${GH}</a>`;
 const MAIL='<svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>';
-// const social=m=>social0()+(m?`<a class="icon" href="mailto:${esc(S.email)}" aria-label="Email" title="Copy email address">${MAIL}</a>`:"");
-const resumeBtn=`<a class="btn" href="${esc(S.resume)}" download>Download resume</a>`;
+const social=m=>social0()+(m?`<a class="icon" href="mailto:${esc(S.email)}" aria-label="Email" title="Copy email address">${MAIL}</a>`:"");
+const resumeBtn=`<a class="btn" href="${esc(S.resume)}" target="_blank" rel="noopener noreferrer">View resume</a>`;
+const resumeBtn_download=`<a class="btn" href="${esc(S.resume)}" download>Download resume</a>`;
 
 
 document.title=`${S.name} | Data Science, Analytics & AI`;
 $("#brand").textContent=S.name;
-$("#hero").innerHTML=`<div><h1>Hi! I'm Gauri 👋🏼</h1><p class="headline">${esc(S.headline)}</p>
-<p class="headline">${esc(S.location)}</p>
+$("#hero").innerHTML=`<div><h1>Hi! I'm Gauri 👋🏼</h1><p class="headline role">${esc(S.headline)}</p>
+<p class="headline loc">${rich(S.location)}</p>
 <p class="bio">${rich(S.bio)}</p><div class="actions">${resumeBtn}${social()}</div></div>
 <div class="photo"><img src="${esc(S.photo)}" alt="${esc(S.photoAlt)}" width="340" height="340"></div>`;
 $("#lenses").innerHTML=S.lenses.map(l=>`<div class="lens"><h2>${esc(l.title)}</h2><p>${rich(l.text)}</p>${tags(l.tags)}</div>`).join("");
@@ -33,7 +32,8 @@ $("#recognition-list").innerHTML=S.recognition.map(r=>`<article class="rec"><h3>
 ${r.date?`<p class="meta">${ph(r.date)}</p>`:""}
 
 <p>${rt(r.text)}</p>${r.link?`<p>${ext(r.link,r.linkLabel||"Link")}</p>`:""}</article>`).join("");
-$("#contact-inner").innerHTML=`<h2>${esc(S.contactTitle||"Get in touch")}</h2><p class="sub">${rich(S.contactMessage)}</p><div class="actions">${resumeBtn}${social(true)}</div>`;
+$("#contact-inner").innerHTML=`<h2>${esc(S.contactTitle||"Get in touch")}</h2>
+<p class="sub">${rich(S.contactMessage)}</p><div class="actions">${resumeBtn_download}${social(true)}</div>`;
 $("#footer").innerHTML=`© ${new Date().getFullYear()} ${esc(S.name)}`;
 
 /* copy email */
