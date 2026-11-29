@@ -28,15 +28,15 @@ Implemented a **RAG-based system** enabling healthcare professionals to query pa
 `
     },
 
-   { visible:true, status:"", title:"Research Copilot Lite", thumb:"assets/images/projects/research-copilot.png", alt:"Placeholder thumbnail for Research Copilot Lite",
+   { visible:true, status:"", title:"Research Copilot", thumb:"assets/images/projects/research-copilot.png", alt:"Placeholder thumbnail for Research Copilot Lite",
    summary:"A research assistant that answers questions over uploaded research papers or documents using retrieval-augmented generation (RAG), Gemini embeddings and a FAISS index, served through Streamlit.",
-   tags:["RAG","Gemini embeddings","FAISS","Streamlit","Document processing"], github:"https://github.com/GauriR011/Research_Assistant", demo:"",
+   tags:["RAG","Vector embeddings", "Chunking" , "FAISS","Streamlit","Document processing"], github:"https://github.com/GauriR011/Research_Assistant", demo:"",
    problem:"Reviewing and synthesizing research papers for thesis writing is a time-consuming and mentally demanding process. Having gone through this experience myself, I decided to build a **RAG-powered assistant** that allows users to upload research papers and interact with them conversationally.",},
  
 
    { visible:true, status:"", title:"American Sign Language Recognition", thumb:"assets/images/projects/asl.png", alt:"Placeholder thumbnail for American Sign Language Recognition",
    summary:"Hybrid deep learning models that recognise American Sign Language from short videos, using MediaPipe Holistic to track hand and pose movement.",
-   tags:["Deep Learning","Computer Vision","MediaPipe","ResNet50","Xception","BiLSTM"], github:"https://github.com/GauriR011/Financial-Risk-for-Loan-Approval", demo:"https://link.springer.com/chapter/10.1007/978-981-96-1758-6_31", demoLabel:"Publication",
+   tags:["Deep Learning","Computer Vision","MediaPipe","ResNet50","Xception","BiLSTM"], github:"https://github.com/GauriR011/ASL-Recognition-using-Deep-Learning", demo:"https://link.springer.com/chapter/10.1007/978-981-96-1758-6_31", demoLabel:"Publication",
    problem:`Sign language is a mode of communication that enables individuals with hearing or speech impairment, or both, to express themselves. Sign Language Recognition from videos has become a new challenge in this research field. This paper focuses on Isolated Sign Language Recognition, which involves recognizing and interpreting phrases or words expressed through gestures and hand movements through a short video.
 
 With the advancement of convolutional and recurrent neural network architectures in Computer Vision, this paper proposes efficient deep learning models to recognize American Sign Language (ASL). The models implemented in this paper are ResNet50, ResNet50 + BiLSTM, Xception, and Xception + BiLSTM. Overall, ResNet50 + BiLSTM peformed the best. The models were trained and evaluated on a 10-gloss subset of the WLASL dataset. Furthermore, a compartive analysis was performed with the models proposed in other research papers implemented for the same purpose.`,
