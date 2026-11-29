@@ -4,11 +4,11 @@
 window.PROJECTS = [
 
   { visible:true, status:"", title:"Financial Risk for Loan Application", thumb:"assets/images/projects/financial-risk.png", alt:"Placeholder thumbnail for Financial Risk for Loan Application",
-   summary:"Logistic Regression, Random Forest and XGBoost models predicting loan approval while balancing profitability and default risk.",
+   summary:"**Logistic Regression**, **Random Forest** and **XGBoost** models predicting **loan approval** while balancing profitability and **default risk**.",
    tags:["Python", "EDA" ,"Feature engineering", "Model Training", "Classification", "Model Testing and Evaluation"], github:"https://github.com/GauriR011/Financial-Risk-for-Loan-Approval", demo:"",
-   problem:"A financial institution wants to grow its loan portfolio by approving more applications without significantly increasing its default risk. Historically, overly cautious approval strategies have led to lost revenue opportunities, while lenient strategies have increased default rates and write-offs.", objective:"Use predictive modeling to identify applicants who are both likely to repay their loans and profitable to approve, balancing approval rates with financial risk and expected returns.",
-   approach:"Data cleaning, feature engineering, scaling, encoding and class balancing, with correlation analysis of risk drivers such as credit score, net worth and debt-to-income ratio. Models were evaluated with precision, recall, F1, confusion matrices and ROC-AUC / PR-AUC curves.",
-   results:"XGBoost performed best, reaching a 97% F1-score." },
+   problem:"A financial institution wants to grow its loan portfolio by approving more applications without significantly increasing its **default risk**. Historically, overly cautious approval strategies have led to lost revenue opportunities, while lenient strategies have increased default rates and write-offs.", objective:"Use **predictive modeling** to identify applicants who are both **likely to repay** their loans and **profitable to approve**, balancing approval rates with financial risk and expected returns.",
+   approach:"**Data cleaning**, **feature engineering**, scaling, encoding and class balancing, with correlation analysis of risk drivers such as credit score, net worth and debt-to-income ratio. Models were evaluated with precision, recall, F1, confusion matrices and ROC-AUC / PR-AUC curves.",
+   results:"**XGBoost** performed best, reaching a **97% F1-score**." },
 
    {
     visible: true,
@@ -22,16 +22,16 @@ window.PROJECTS = [
     demo: "",
     problem: `Developed a web-based conversational AI application to support Alzheimer’s patients through daily interactions and well-being tracking.
 
-Built a personalized conversational chatbot using the Gemini API to engage users in daily interactions and to generate structured journal entries from patient conversations. Designed automated reporting that converts chatbot interactions into structured insights.
+Built a personalized conversational chatbot using the **Gemini API** to engage users in daily interactions and to generate structured journal entries from patient conversations. Designed automated reporting that converts chatbot interactions into structured insights.
 
-Implemented a RAG-based system enabling healthcare professionals to query patient history and analyse long-term cognitive and behavioural trends.
+Implemented a **RAG-based system** enabling healthcare professionals to query patient history and analyse long-term cognitive and behavioural trends.
 `
     },
 
    { visible:true, status:"", title:"Research Copilot Lite", thumb:"assets/images/projects/research-copilot.png", alt:"Placeholder thumbnail for Research Copilot Lite",
    summary:"A research assistant that answers questions over uploaded research papers or documents using retrieval-augmented generation (RAG), Gemini embeddings and a FAISS index, served through Streamlit.",
    tags:["RAG","Gemini embeddings","FAISS","Streamlit","Document processing"], github:"https://github.com/GauriR011/Research_Assistant", demo:"",
-   problem:"Reviewing and synthesizing research papers for thesis writing is a time-consuming and mentally demanding process. Having gone through this experience myself, I decided to build a RAG-powered assistant that allows users to upload research papers and interact with them conversationally.",},
+   problem:"Reviewing and synthesizing research papers for thesis writing is a time-consuming and mentally demanding process. Having gone through this experience myself, I decided to build a **RAG-powered assistant** that allows users to upload research papers and interact with them conversationally.",},
  
 
    { visible:true, status:"", title:"American Sign Language Recognition", thumb:"assets/images/projects/asl.png", alt:"Placeholder thumbnail for American Sign Language Recognition",
@@ -42,17 +42,17 @@ Implemented a RAG-based system enabling healthcare professionals to query patien
 With the advancement of convolutional and recurrent neural network architectures in Computer Vision, this paper proposes efficient deep learning models to recognize American Sign Language (ASL). The models implemented in this paper are ResNet50, ResNet50 + BiLSTM, Xception, and Xception + BiLSTM. Overall, ResNet50 + BiLSTM peformed the best. The models were trained and evaluated on a 10-gloss subset of the WLASL dataset. Furthermore, a compartive analysis was performed with the models proposed in other research papers implemented for the same purpose.`,
    objective:"Classify American Sign Language from short videos using hybrid deep learning models.",
    approach:"ResNet50 and Xception extract frame features, a BiLSTM models the sequence, and MediaPipe Holistic captures the signer's hand and pose movement.",
-   results:"The ResNet50 + BiLSTM model performed best, reaching 75% accuracy. Published as a Springer proceedings chapter." },
+   results:"The **ResNet50 + BiLSTM** model performed best, reaching **75% accuracy**. Published as a Springer proceedings chapter." },
 
   
 
   { visible:true, status:"", title:"Netflix Engagement Reports", thumb:"assets/images/projects/netflix.png", alt:"Placeholder thumbnail for Netflix Engagement Reports",
-   summary:"Logistic Regression, Random Forest and XGBoost models predicting loan approval while balancing profitability and default risk.",
+   summary:"An R analysis of Netflix Engagement Reports (July 2023 – June 2025), exploring whether movies form distinct **performance segments** and whether **global availability** affects performance.",
    tags:["R","Data analysis ","Data visualization","Metrics", "Feature engineering"], github:"https://github.com/GauriR011/Netflix-Engagement-Reports", demo:"",
    problem:"This R project analyzes Netflix movie viewing data from Netflix’s Engagement Reports covering the period from July 2023 to June 2025.",
    approach:`The project focuses on two main questions:
 
-1. Do Netflix movies form distinct performance segments?
+1. **Do Netflix movies form distinct performance segments?**
 
 Specifically, can movies be grouped into meaningful segments based on:
 
@@ -60,7 +60,7 @@ Overall viewership/engagement
 Movie runtime
 Viewing efficiency, or views relative to movie length
 
-2. Does global availability affect movie performance?
+2. **Does global availability affect movie performance?**
 
 After creating the performance segments, we investigate whether movies that are globally available are more likely to belong to higher-performing segments than movies that are not globally available.`,},
 
