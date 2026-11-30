@@ -6,7 +6,7 @@ window.SITE = {
   location: `Dubai, United Arab Emirates (UAE Golden Visa Holder)
    Open to opportunities in the UK (HPI Visa)`, // change if you prefer another location
   bio: `Master’s graduate in Data Science from the University of Texas at Austin with experience in **data science, machine learning, and analytics-driven product insights**. 
-  Skilled in using Python and SQL to & **analyse large-scale datasets, build predictive models**, and **develop dashboards** that support business decision-making and performance tracking. 
+  Skilled in using Python and SQL to **analyse large-scale datasets, build predictive models**, and **develop dashboards** that support business decision-making and performance tracking. 
   Hands-on experience developing and evaluating **deep neural networks, NLP solutions, Agentic AI and AI-powered applications** using Python and open-source ML frameworks.`,
   photo: "assets/images/projects/Headshot_3.png", // replace with e.g. assets/images/profile.jpg
   photoAlt: "Portrait of Gauri Revankar",
