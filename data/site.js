@@ -60,13 +60,14 @@ window.SITE = {
     { school: "Heriot-Watt University, Dubai", degree: "BSc Computer Science (Data Science)", dates: "Sep 2021 – Jul 2024", notes: ["First Class Honors", "Deputy Principal's Award 2022, 2023, 2024"] }
   ],
   skills: [
-    { group: "Programming languages", items: ["Python", "SQL", "Java", "R", "DAX"] },
-    { group: "Machine learning & AI", items: ["TensorFlow", "PyTorch", "Keras", "Scikit-learn", "Predictive Modelling", "Deep Learning", "NLP", "Generative AI", "LLM APIs", "RAG", "Agentic AI", "LangChain", "Prompt Engineering"] },
+    { group: "Programming languages", items: ["Python", "SQL", "Java", "R", "DAX", "Pandas", "NumPy"] },
+    { group: "Machine learning & AI", items: ["TensorFlow", "PyTorch", "Keras", "Scikit-learn", "Predictive Modelling", "Deep Learning", "Computer Vision", "Time-Series Modelling"] },
     { group: "Statistics", items: ["Hypothesis Testing", "A/B Testing", "Confidence Intervals", "Statistical Analysis", "Model Evaluation"] },
-    { group: "Analytics & visualisation", items: ["Power BI", "Tableau", "Excel", "Plotly", "Dash", "Streamlit", "Pandas", "NumPy"] },
-    // { group: "Frameworks & development", items: ["FastAPI", "Flutter", "Docker", "Postman", "REST APIs"] },
-    { group: "Databases", items: ["MySQL", "PostgreSQL", "MongoDB", "Firebase", "Vector Databases"] },
-    { group: "Automation & cloud", items: ["Power Automate", "Power Apps", "Azure Storage", "SharePoint", "ETL/ELT", "Workflow Automation"] }
+    { group: "AI", items:["NLP", "Generative AI", "LLM APIs", "RAG", "Agentic AI", "LangChain", "Prompt Engineering", "CrewAI", "Multi-Agent systems"]},
+    { group: "Visualisation and Tools", items: ["Power BI", "Tableau", "Excel", "Plotly", "Dash", "Streamlit", "Power Apps"] },
+    { group: "Tools & Dev", items: ["FastAPI", "Flutter", "Docker", "Postman", "REST APIs", "Git"] },
+    { group: "Databases", items: ["MySQL", "PostgreSQL", "MongoDB", "Firebase", "Vector Databases", "Azure Storage", "SharePoint"] },
+    { group: "Automation & cloud", items: ["ETL/ELT", "Workflow Automation", "Power Automate", "CI/CD"] }
   ],
   recognition: [
     { title: "American Sign Language Recognition using Deep Learning Models", kind: "Publication", venue: "18th International Conference on Information Technology and Applications (ICITA 2024)", date: "2 October 2024", link: "https://link.springer.com/chapter/10.1007/978-981-96-1758-6_31", linkLabel: "View publication",

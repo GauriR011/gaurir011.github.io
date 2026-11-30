@@ -7,7 +7,7 @@ window.PROJECTS = [
    summary:"**Logistic Regression**, **Random Forest** and **XGBoost** models predicting **loan approval** while balancing profitability and **default risk**.",
    tags:["Python", "EDA" ,"Feature engineering", "Model Training", "Classification", "Model Testing and Evaluation"], github:"https://github.com/GauriR011/Financial-Risk-for-Loan-Approval", demo:"",
    problem:"A financial institution wants to grow its loan portfolio by approving more applications without significantly increasing its **default risk**. Historically, overly cautious approval strategies have led to lost revenue opportunities, while lenient strategies have increased default rates and write-offs.", objective:"Use **predictive modeling** to identify applicants who are both **likely to repay** their loans and **profitable to approve**, balancing approval rates with financial risk and expected returns.",
-   approach:"**Data cleaning**, **feature engineering**, scaling, encoding and class balancing, with correlation analysis of risk drivers such as credit score, net worth and debt-to-income ratio. Models were evaluated with precision, recall, F1, confusion matrices and ROC-AUC / PR-AUC curves.",
+   approach:"Data cleaning, feature engineering, scaling, encoding and class balancing, with correlation analysis of risk drivers such as credit score, net worth and debt-to-income ratio. Models **(Logistic Regression, Random Forest, and XGBoost )** were evaluated with precision, recall, F1, confusion matrices and ROC-AUC / PR-AUC curves.",
    results:"**XGBoost** performed best, reaching a **97% F1-score**." },
 
    {
@@ -20,12 +20,11 @@ window.PROJECTS = [
     tags: ["Gemini API", "RAG", "Chatbot"],
     github: "https://github.com/GauriR011/Alz_chatbot",
     demo: "",
-    problem: `Developed a web-based conversational AI application to support Alzheimer’s patients through daily interactions and well-being tracking.
+    problem: `A web-based application designed to support individuals with Alzheimer’s disease through daily conversational interaction. The system engages patients in natural dialogue to understand their mood, daily activities, and overall well-being.
 
-Built a personalized conversational chatbot using the **Gemini API** to engage users in daily interactions and to generate structured journal entries from patient conversations. Designed automated reporting that converts chatbot interactions into structured insights.
+The conversations are processed using a **Large Language Model (LLM)**, which extracts meaningful insights and automatically generates structured journal entries. These journals help caregivers and medical professionals monitor cognitive and emotional patterns over time.
 
-Implemented a **RAG-based system** enabling healthcare professionals to query patient history and analyse long-term cognitive and behavioural trends.
-`
+In addition, the app includes a **Retrieval-Augmented Generation (RAG) system** that enables healthcare professionals to query patient history and journal logs, making it easier to analyze long-term behavioral and medical trends.`
     },
 
    { visible:true, status:"", title:"Research Copilot", thumb:"assets/images/projects/research-copilot.png", alt:"Placeholder thumbnail for Research Copilot Lite",
