@@ -16,7 +16,6 @@ const resumeBtn=`<a class="btn" href="${esc(S.resume)}" target="_blank" rel="noo
 const resumeBtn_download=`<a class="btn" href="${esc(S.resume)}" download>Download resume</a>`;
 
 
-document.title=`${S.name} | Data Science, Analytics & AI`;
 $("#brand").textContent=S.name;
 $("#hero").innerHTML=`<div><h1>Hi! I'm Gauri 👋🏼</h1><p class="headline role">${esc(S.headline)}</p>
 <p class="headline loc">${rich(S.location)}</p>
