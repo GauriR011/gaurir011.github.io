@@ -17,7 +17,7 @@ window.PROJECTS = [
     thumb: "assets/images/projects/remind.png",
     alt: "Placeholder thumbnail for AlzBot",
     summary: "A conversational AI web application supporting Alzheimer's patients with daily interactions and well-being tracking, built on the Gemini API.",
-    tags: ["Gemini API", "RAG", "Chatbot"],
+    tags: ["Gemini API", "RAG", "Chatbot", "Streamlit", "Chunking", "Embeddings", "Prompt Engineering"],
     github: "https://github.com/GauriR011/Alz_chatbot",
     demo: "",
     problem: `A web-based application designed to support individuals with Alzheimer’s disease through daily conversational interaction. The system engages patients in natural dialogue to understand their mood, daily activities, and overall well-being.
@@ -62,6 +62,33 @@ Viewing efficiency, or views relative to movie length
 2. **Does global availability affect movie performance?**
 
 After creating the performance segments, we investigate whether movies that are globally available are more likely to belong to higher-performing segments than movies that are not globally available.`,},
+
+
+  { visible:true, status:"", title:"PwC Business Insights & Analytics Dashboard Suite", thumb:"assets/images/projects/PwC_PowerBI_dashboard.png", alt:"Placeholder thumbnail for PwC Business Insights & Analytics Dashboard",
+   summary:"This project showcases the application of data analytics and business intelligence techniques to explore business performance across three key areas of PwC: **call center operations, customer retention, and workforce diversity**.",
+   tags:["Microsoft Power BI","Excel","DAX","Data Analysis","Data Visualization","KPIs","Metrics"], 
+   github:"https://github.com/GauriR011/PwC-Business-Insights-Analytics", demo:"",
+   problem:"Using Microsoft Power BI, I developed interactive dashboards to transform raw datasets into meaningful visual insights, monitor key performance indicators (KPIs), and support data-driven business decision-making.",
+   approach:`
+   Three kinds of analysis are performed in this project:
+   1. **Call Center Performance Analysis**
+
+Analyze call center operations and customer service performance through KPIs such as answered and abandoned calls, average speed of answer, call volumes, agent performance, and customer satisfaction.
+
+2. **Customer Retention & Churn Analysis**
+
+Explore customer retention patterns and churn-related indicators to understand customer attrition, identify potential areas of concern, and support customer retention strategies.
+   
+3. **Workforce Diversity & Inclusion Analysis**
+
+Examine workforce demographics and gender-related metrics across hiring, promotions, turnover, and performance to identify potential disparities and areas for improvement.   
+
+`
+
+
+},
+
+
 
 
  /* Hidden projects from your resumes. Set visible:true to show (swap with one above to keep six). */
