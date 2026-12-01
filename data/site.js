@@ -27,16 +27,11 @@ window.SITE = {
         "Supported **functionality testing** for product listing page (PLP) boosting and new applications by writing test cases and giving feedback."],
       tags: ["SQL", "Excel", "Python", "BERTopic", "Top2Vec", "Streamlit"] },
 
-      { company: "Heriot-Watt University", title: "Teacher's Assistant", place: "Dubai, UAE", dates: "Jan 2024 – Mar 2024",
+      { company: "Heriot-Watt University", title: "Teacher's Assistant", place: "Dubai, UAE", dates: "Sept 2023 – Mar 2024",
       bullets: [
         "Worked as a **Lab Helper** for Year 1 and 2 students for the *Software Development* and *Data Structures and Algorithms* courses.", 
-        "Role involved clearing concepts and assignment-related doubts of students during the lab session."],
-      tags: ["Interpersonal Communication", "Problem Solving", "Evaluation and Feedback", "Communication"] },
-
-       { company: "Heriot-Watt University", title: "Teacher's Assistant", place: "Dubai, UAE", dates: "Sept 2023 – Nov 2023",
-      bullets: [
-        "Worked as a **Lab Helper** for Year 2 students for the *Data Structures and Algorithms* course.", 
-        "Role involved clearing concepts and assignment-related doubts of students during the lab sessions and providing assistance in code checking and marking during submissions."],
+        "Role involved clearing concepts and assignment-related doubts of students during the lab session and providing assistance in code checking and marking during submissions."
+      ],
       tags: ["Interpersonal Communication", "Problem Solving", "Evaluation and Feedback", "Communication"] },
     
       { company: "Reckitt", title: "Mobile Application Development Intern", place: "Dubai, UAE", dates: "Jul 2023 – Sep 2023",
